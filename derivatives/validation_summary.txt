@@ -1,0 +1,14 @@
+--- Validation Summary ---
+Total issues: 63752
+By severity:
+  ERROR: 13305
+  WARNING: 46012
+  INFO: 4435
+By validator:
+  nwbinspector: 46012
+  pynwb: 13305
+  dandi: 4435
+By standard:
+  N/A: 46012
+  NWB: 13305
+  DANDI-LAYOUT: 4435
